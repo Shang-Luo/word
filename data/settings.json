@@ -1,0 +1,10 @@
+{
+  "daily_new_count": 20,
+  "review_mode": "识别模式（选择题）",
+  "audio_enabled": true,
+  "auto_play_audio": false,
+  "font_size": "中",
+  "llm_api_key": "",
+  "llm_api_url": "https://api.deepseek.com",
+  "llm_model": "deepseek-chat"
+}

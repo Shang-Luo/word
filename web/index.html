@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>智能单词本</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="text/javascript" src="/eel.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="sidebar-hover-zone" aria-hidden="true"></div>
+      <aside class="sidebar">
+        <div class="brand-block">
+          <h1>智能单词本</h1>
+          <p>AI驱动的词汇学习</p>
+        </div>
+        <nav class="sidebar-nav" id="sidebar-nav"></nav>
+        <div class="sidebar-footer">© 2026 智能单词本</div>
+      </aside>
+      <main class="content-area">
+        <div id="app"></div>
+      </main>
+    </div>
+
+    <div class="modal-backdrop hidden" id="modal-backdrop">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h3>添加单词</h3>
+          <button id="close-modal" class="icon-button" type="button">×</button>
+        </div>
+        <form id="word-form" class="word-form">
+          <label>
+            <span>单词</span>
+            <input name="word" required />
+          </label>
+          <label>
+            <span>音标</span>
+            <input name="phonetic" placeholder="/fəˈnetɪk/" required />
+          </label>
+          <label>
+            <span>释义</span>
+            <input name="meaning" required />
+          </label>
+          <label>
+            <span>例句</span>
+            <textarea name="example" rows="3" required></textarea>
+          </label>
+          <button class="primary-button" type="submit">保存单词</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+  </html>
