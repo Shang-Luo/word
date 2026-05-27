@@ -18,10 +18,6 @@
 - 剧本会话数据保存在 [data/conversations.json](data/conversations.json)
 - 审讯式单词学习模式的完整设计见 [design/interrogation_mode_design.md](design/interrogation_mode_design.md)
 
-## 运行要求
-
-本项目按你的要求使用系统 Python，不依赖虚拟环境。
-
 ### 依赖
 
 - Python 3.10+
@@ -33,7 +29,7 @@
 pip install -r requirements.txt
 ```
 
-如果你只想单独安装 Eel：
+如果您只想单独安装 Eel：
 
 ```powershell
 pip install eel
@@ -578,10 +574,7 @@ console.log(state.vocabulary.summary.learning);
 - 当前 review_mode 设置项已经保存，但复习逻辑尚未完全按“识别模式 / 拼写模式 / 混合模式”分流实现
 - active_session 仅保存当前会话，不是完整历史，会话历史在 progress.json 的 recent_sessions 中
 
-## 后续扩展建议
-
-如果你后面要继续扩展，优先级建议如下：
-
+## 后续扩展设想
 1. 新增单独的单词状态查询接口，方便测试和外部脚本调用。
 2. 给单词状态流转增加更细粒度规则，例如 fuzzy 单独保留为弱掌握状态。
 3. 基于 recent_sessions 增加更完整的历史记录页面。
